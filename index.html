@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>积分冲刺规划器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+<h1>积分冲刺规划器</h1>
+<p class="sub">在任务截止日前，算清还差多少分、每天至少要拿多少分。</p>
+<label>当前积分 <input id="current" type="number" value="180" min="0"></label>
+<label>目标积分 <input id="target" type="number" value="2000" min="0"></label>
+<label>剩余天数 <input id="days" type="number" value="13" min="0"></label>
+<label>每天可获得积分 <input id="daily" type="number" value="80" min="0"></label>
+<div class="bar"><div id="fill"></div></div>
+<p id="percent"></p>
+<section id="result" aria-live="polite"></section>
+<p class="tip">提示：每日任务别漏签到与浏览，每周任务尽早做，每月作品提前发布。</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
